@@ -1,0 +1,11 @@
+ROS 2 Humble live TF verification
+ROS_DOMAIN_ID=177; ROS_LOCALHOST_ONLY=1
+Commands: ros2 run rm_tf_demo tf_broadcaster; python3 tf_target_demo.py
+Capture duration: 8 s; processes stopped after capture.
+Valid TF samples: 15
+Camera origin: (0.100, 0.000, 0.200) m in every sample
+Target Y: -1.000 m in every sample
+Reference at each TF timestamp: pitch=0.6*sin(t), target=(0.1+3*cos(pitch), -1, 0.2-3*sin(pitch))
+Max coordinate error against timestamp reference: 0.000496999 m (log rounding tolerance: 0.000501 m)
+Target Z range observed: [-1.489, 1.858] m
+Result: PASS

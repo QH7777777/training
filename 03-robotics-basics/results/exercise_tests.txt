@@ -1,0 +1,13 @@
+test_aim_directions (test_exercise.ExerciseTests) ... ok
+test_aim_horizontal_threshold (test_exercise.ExerciseTests) ... ok
+test_aim_rejects_nonfinite_coordinates (test_exercise.ExerciseTests) ... ok
+test_optical_axes (test_exercise.ExerciseTests) ... ok
+test_small_offset_rotates_with_large_platform (test_exercise.ExerciseTests) ... ok
+test_yaw_composition_against_expanded_formula (test_exercise.ExerciseTests) ... ok
+test_yaw_identity_and_quarter_turn (test_exercise.ExerciseTests) ... ok
+test_yaw_reference_example (test_exercise.ExerciseTests) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK

@@ -1,0 +1,31 @@
+[INFO] [1795788868.979511249] [robotics_target_transform_demo]: TF时刻=1795788868.857785860；camera原点=(0.100, 0.000, 0.200) m；合成目标base=(2.586, -1.000, -1.480) m
+[INFO] [1795788869.458351856] [robotics_target_transform_demo]: TF时刻=1795788869.357768965；camera原点=(0.100, 0.000, 0.200) m；合成目标base=(2.640, -1.000, -1.396) m
+[INFO] [1795788869.958447804] [robotics_target_transform_demo]: TF时刻=1795788869.857736985；camera原点=(0.100, 0.000, 0.200) m；合成目标base=(2.874, -1.000, -0.941) m
+[INFO] [1795788870.458417673] [robotics_target_transform_demo]: TF时刻=1795788870.357747299；camera原点=(0.100, 0.000, 0.200) m；合成目标base=(3.077, -1.000, -0.171) m
+[INFO] [1795788870.958499826] [robotics_target_transform_demo]: TF时刻=1795788870.857754779；camera原点=(0.100, 0.000, 0.200) m；合成目标base=(3.055, -1.000, 0.715) m
+[INFO] [1795788871.458439071] [robotics_target_transform_demo]: TF时刻=1795788871.357810907；camera原点=(0.100, 0.000, 0.200) m；合成目标base=(2.831, -1.000, 1.442) m
+[INFO] [1795788871.958229216] [robotics_target_transform_demo]: TF时刻=1795788871.857857146；camera原点=(0.100, 0.000, 0.200) m；合成目标base=(2.615, -1.000, 1.836) m
+[INFO] [1795788872.458427201] [robotics_target_transform_demo]: TF时刻=1795788872.357764624；camera原点=(0.100, 0.000, 0.200) m；合成目标base=(2.600, -1.000, 1.858) m
+[INFO] [1795788872.958426315] [robotics_target_transform_demo]: TF时刻=1795788872.857832178；camera原点=(0.100, 0.000, 0.200) m；合成目标base=(2.800, -1.000, 1.507) m
+[INFO] [1795788873.458386091] [robotics_target_transform_demo]: TF时刻=1795788873.357778312；camera原点=(0.100, 0.000, 0.200) m；合成目标base=(3.037, -1.000, 0.813) m
+[INFO] [1795788873.958434100] [robotics_target_transform_demo]: TF时刻=1795788873.857751633；camera原点=(0.100, 0.000, 0.200) m；合成目标base=(3.088, -1.000, -0.069) m
+[INFO] [1795788874.458371210] [robotics_target_transform_demo]: TF时刻=1795788874.357767189；camera原点=(0.100, 0.000, 0.200) m；合成目标base=(2.904, -1.000, -0.866) m
+[INFO] [1795788874.958309063] [robotics_target_transform_demo]: TF时刻=1795788874.857763762；camera原点=(0.100, 0.000, 0.200) m；合成目标base=(2.661, -1.000, -1.362) m
+[INFO] [1795788875.458413842] [robotics_target_transform_demo]: TF时刻=1795788875.357827837；camera原点=(0.100, 0.000, 0.200) m；合成目标base=(2.579, -1.000, -1.489) m
+[INFO] [1795788875.958413810] [robotics_target_transform_demo]: TF时刻=1795788875.857830433；camera原点=(0.100, 0.000, 0.200) m；合成目标base=(2.730, -1.000, -1.244) m
+Traceback (most recent call last):
+  File "/home/qijingbo/Documents/Codex/2026-11-27/https-github-com-qh7777777-training-git-2/work/training/03-robotics-basics/code/tf_target_demo.py", line 53, in <module>
+    main()
+  File "/home/qijingbo/Documents/Codex/2026-11-27/https-github-com-qh7777777-training-git-2/work/training/03-robotics-basics/code/tf_target_demo.py", line 43, in main
+    rclpy.spin(node)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+    executor.spin_once()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 812, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 801, in _spin_once_impl
+    handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 784, in wait_for_ready_callbacks
+    return next(self._cb_iter)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 685, in _wait_for_ready_callbacks
+    raise ExternalShutdownException()
+rclpy.executors.ExternalShutdownException

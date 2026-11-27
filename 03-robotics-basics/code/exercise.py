@@ -5,8 +5,8 @@ from robotics_demo import rotate2d
 
 def optical_to_link(point_optical):
     """理想共原点安装：光学 X右Y下Z前 → link X前Y左Z上。"""
-    # 基础 1：根据前、左、上对应的光学分量，返回三个坐标。
-    raise NotImplementedError("请完成光学坐标换轴")
+    optical_x, optical_y, optical_z = point_optical
+    return optical_z, -optical_x, -optical_y
 
 
 def aim_angles(point_reference):
@@ -15,8 +15,13 @@ def aim_angles(point_reference):
     参考系 X前Y左Z上，理想转轴共点。elevation 向上为正。
     如果输入有非有限值，或水平距离 <= 1e-12 m，应抛出 ValueError。
     """
-    # 基础 2：使用 isfinite、hypot 和 atan2，实现上述约定。
-    raise NotImplementedError("请完成几何角度计算")
+    x, y, z = point_reference
+    if not all(math.isfinite(value) for value in (x, y, z)):
+        raise ValueError("目标坐标必须是有限数值")
+    horizontal_distance = math.hypot(x, y)
+    if horizontal_distance <= 1e-12:
+        raise ValueError("目标水平距离过小，yaw 没有唯一解")
+    return math.atan2(y, x), math.atan2(z, horizontal_distance)
 
 
 def small_yaw_to_base(point_small, big_yaw, small_yaw, small_offset, big_offset):
@@ -28,6 +33,12 @@ def small_yaw_to_base(point_small, big_yaw, small_yaw, small_offset, big_offset)
     p_L = Rz(small_yaw) p_S + small_offset
     p_B = Rz(big_yaw) p_L + big_offset
     """
-    # 进阶：调用两次 rotate2d，分别得到 L、B 中的水平分量。
-    # 每次旋转后加该段偏移，Z 只累加对应的高度偏移。
-    raise NotImplementedError("请完成小 yaw 到大 yaw、底盘的连续变换")
+    # S → L：small_offset 已经用 L 的轴表达，在旋转目标后加入。
+    large_x, large_y = rotate2d(point_small[0], point_small[1], small_yaw)
+    large_x += small_offset[0]
+    large_y += small_offset[1]
+    large_z = point_small[2] + small_offset[2]
+
+    # L → B：大 yaw 同时旋转目标位移和小 yaw 的安装偏移。
+    base_x, base_y = rotate2d(large_x, large_y, big_yaw)
+    return base_x + big_offset[0], base_y + big_offset[1], large_z + big_offset[2]
