@@ -1,0 +1,58 @@
+{
+  "patrol_abc": {
+    "sent": [
+      "A",
+      "B",
+      "C"
+    ],
+    "results": {
+      "A": "SUCCEEDED",
+      "B": "SUCCEEDED",
+      "C": "SUCCEEDED"
+    },
+    "final_event": "PATROL_SUCCEEDED",
+    "elapsed_sec": 14.663,
+    "exit_code": 0
+  },
+  "patrol_modified": {
+    "sent": [
+      "A",
+      "B",
+      "D",
+      "C"
+    ],
+    "results": {
+      "A": "SUCCEEDED",
+      "B": "SUCCEEDED",
+      "D": "SUCCEEDED",
+      "C": "SUCCEEDED"
+    },
+    "final_event": "PATROL_SUCCEEDED",
+    "elapsed_sec": 44.592,
+    "exit_code": 0
+  },
+  "patrol_unreachable": {
+    "sent": [
+      "A",
+      "OUTSIDE"
+    ],
+    "results": {
+      "A": "SUCCEEDED",
+      "OUTSIDE": "FAILED"
+    },
+    "final_event": "PATROL_FAILED",
+    "elapsed_sec": 40.704,
+    "exit_code": 1
+  },
+  "patrol_cancel": {
+    "sent": [
+      "A"
+    ],
+    "results": {
+      "A": "CANCELED"
+    },
+    "final_event": "PATROL_CANCELED",
+    "elapsed_sec": 3.445,
+    "exit_code": 2
+  }
+}

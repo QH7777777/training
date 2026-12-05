@@ -1,0 +1,4 @@
+BOX_INSERTED_DURING_NAVIGATION {"xy": [-1.5619154626416503, 0.4927819861886178], "size_m": [0.35, 0.35, 0.6], "costmap_before": {"global": 39, "local": 39}}
+COSTMAP_AFTER_INSERTION {"global": 99, "local": 99}
+DYNAMIC_NAVIGATION_RESULT {"goal": [2.0, 0.5, 0.0], "obstacle_xy": [-1.5619154626416503, 0.4927819861886178], "box_size_m": [0.35, 0.35, 0.6], "costmap_before": {"global": 39, "local": 39}, "costmap_max_after": {"global": 99, "local": 99}, "navigation_status": 4, "timed_out": false, "elapsed_sec": 24.620081597000535, "max_recoveries": 0, "final_xy": [1.8890848855283395, 0.2817791371956276], "plan_messages": 24}
+BOX_REMOVED True

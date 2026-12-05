@@ -1,0 +1,22 @@
+{
+  "small": {
+    "path_length_m": 5.891175899744498,
+    "min_occupied_cell_clearance_m": 0.30282745812576195,
+    "mean_occupied_cell_clearance_m": 0.4388053943242212,
+    "estimated_trajectory_length_m": 4.388143521836467,
+    "navigation_status": 4,
+    "navigation_wall_seconds": 20.811222340000313,
+    "max_recoveries": 0,
+    "final_position_error_m": 0.07356767674488142
+  },
+  "large": {
+    "path_length_m": 4.754760673786308,
+    "min_occupied_cell_clearance_m": 0.3362287719945936,
+    "mean_occupied_cell_clearance_m": 0.49527822530968213,
+    "estimated_trajectory_length_m": 4.391618206425391,
+    "navigation_status": 4,
+    "navigation_wall_seconds": 19.012257030999535,
+    "max_recoveries": 0,
+    "final_position_error_m": 0.13212036292099041
+  }
+}

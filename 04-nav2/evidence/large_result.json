@@ -1,0 +1,77 @@
+{
+  "label": "large",
+  "params": {
+    "global": {
+      "inflation_layer.inflation_radius": 0.85,
+      "inflation_layer.cost_scaling_factor": 3.0,
+      "robot_radius": 0.22
+    },
+    "local": {
+      "inflation_layer.inflation_radius": 0.55,
+      "inflation_layer.cost_scaling_factor": 3.0,
+      "robot_radius": 0.22
+    }
+  },
+  "start": [
+    -2.0,
+    -0.5,
+    0.0
+  ],
+  "goal": [
+    2.0,
+    0.5,
+    0.0
+  ],
+  "actual_start": [
+    -1.99998,
+    -0.500002,
+    0.008669,
+    0.000194,
+    0.002305,
+    1.4e-05
+  ],
+  "estimated_start": [
+    -2.0001407196129133,
+    -0.5019041411351276,
+    -0.00021327922979760532
+  ],
+  "final_ground_truth": [
+    1.82782,
+    0.572083,
+    0.008805,
+    -4.6e-05,
+    0.001106,
+    0.140613
+  ],
+  "final_estimate": [
+    1.7771604240537293,
+    0.45006088043424974,
+    0.09142815842850587
+  ],
+  "status": 4,
+  "timed_out": false,
+  "navigation_wall_seconds": 19.012257030999535,
+  "final_position_error_m": 0.13212036292099041,
+  "final_yaw_error_deg": -2.8180838380662125,
+  "reference_path_points": 190,
+  "plan_topic_messages": 20,
+  "max_recoveries": 0,
+  "costmap": {
+    "resolution": 0.05000000074505806,
+    "origin": [
+      -10.0,
+      -10.0
+    ],
+    "width": 384,
+    "height": 384
+  },
+  "static": {
+    "resolution": 0.05000000074505806,
+    "origin": [
+      -10.0,
+      -10.0
+    ],
+    "width": 384,
+    "height": 384
+  }
+}

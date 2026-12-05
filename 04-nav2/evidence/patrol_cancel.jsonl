@@ -1,0 +1,8 @@
+{"event": "CONFIG", "elapsed_sec": 0.0, "config": {"frame_id": "map", "server_timeout_sec": 60.0, "goal_timeout_sec": 120.0, "cancel_timeout_sec": 15.0, "waypoints": {"A": [-1.8, -0.5, 0.0], "B": [-1.8, 0.5, 1.57], "C": [-0.5, 1.8, 0.0], "D": [0.5, 1.8, 0.0], "OUTSIDE": [6.0, 0.0, 0.0]}, "route": ["A", "B", "C"]}}
+{"event": "READY", "elapsed_sec": 3.021, "use_sim_time": true}
+{"event": "GOAL_SENT", "elapsed_sec": 3.021, "index": 1, "waypoint": "A", "target": [-1.8, -0.5, 0.0]}
+{"event": "INTERRUPTED", "elapsed_sec": 3.414, "waypoint": "A"}
+{"event": "CANCEL_REQUEST", "elapsed_sec": 3.414}
+{"event": "CANCEL_RESPONSE", "elapsed_sec": 3.416, "acknowledged": true}
+{"event": "SEGMENT_RESULT", "elapsed_sec": 3.445, "index": 1, "waypoint": "A", "outcome": "CANCELED", "action_status": 5, "final_xy": [-1.92, -0.645], "distance_to_target_m": 0.188, "timed_out": false}
+{"event": "PATROL_CANCELED", "elapsed_sec": 3.445, "reached": []}

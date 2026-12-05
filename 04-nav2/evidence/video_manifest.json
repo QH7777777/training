@@ -1,0 +1,34 @@
+{
+  "patrol_abc": {
+    "seconds": 23.7,
+    "fps": 10.0,
+    "frames": 237,
+    "bytes": 3742571,
+    "sha256": "1d727e7734fe01acfe8dbf683ff85f8674f80bb3bc9c77e6cef68280efdd42b1",
+    "download_url": "https://github.com/QH7777777/training/releases/download/nav2-assignment-2026-12-05/patrol_abc.webm"
+  },
+  "patrol_modified": {
+    "seconds": 53.7,
+    "fps": 10.0,
+    "frames": 537,
+    "bytes": 9919658,
+    "sha256": "da69711699b701bfaa69b60f48f2cc692929490095516de38ee88ac3249b00b2",
+    "download_url": "https://github.com/QH7777777/training/releases/download/nav2-assignment-2026-12-05/patrol_modified.webm"
+  },
+  "patrol_unreachable": {
+    "seconds": 49.7,
+    "fps": 10.0,
+    "frames": 497,
+    "bytes": 7651859,
+    "sha256": "81fd75202fcb23ade5671841167d475f999fc9098d399b827a377754cf145843",
+    "download_url": "https://github.com/QH7777777/training/releases/download/nav2-assignment-2026-12-05/patrol_unreachable.webm"
+  },
+  "A_dynamic": {
+    "seconds": 37.2,
+    "fps": 10.0,
+    "frames": 372,
+    "bytes": 6073955,
+    "sha256": "ac7fcbfea61932f9a10534eb6af1a14dc1544131a96c9f0e63854d0b27a251eb",
+    "download_url": "https://github.com/QH7777777/training/releases/download/nav2-assignment-2026-12-05/A_dynamic.webm"
+  }
+}

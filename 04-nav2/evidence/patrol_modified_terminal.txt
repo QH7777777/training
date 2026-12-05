@@ -1,0 +1,11 @@
+{"event": "CONFIG", "elapsed_sec": 0.0, "config": {"frame_id": "map", "server_timeout_sec": 60.0, "goal_timeout_sec": 120.0, "cancel_timeout_sec": 15.0, "waypoints": {"A": [-1.8, -0.5, 0.0], "B": [-1.8, 0.5, 1.57], "C": [-0.5, 1.8, 0.0], "D": [0.5, 1.8, 0.0], "OUTSIDE": [6.0, 0.0, 0.0]}, "route": ["A", "B", "D", "C"]}}
+{"event": "READY", "elapsed_sec": 2.072, "use_sim_time": true}
+{"event": "GOAL_SENT", "elapsed_sec": 2.073, "index": 1, "waypoint": "A", "target": [-1.8, -0.5, 0.0]}
+{"event": "SEGMENT_RESULT", "elapsed_sec": 18.755, "index": 1, "waypoint": "A", "outcome": "SUCCEEDED", "action_status": 4, "final_xy": [-1.879, -0.278], "distance_to_target_m": 0.236, "timed_out": false}
+{"event": "GOAL_SENT", "elapsed_sec": 18.755, "index": 2, "waypoint": "B", "target": [-1.8, 0.5, 1.57]}
+{"event": "SEGMENT_RESULT", "elapsed_sec": 22.667, "index": 2, "waypoint": "B", "outcome": "SUCCEEDED", "action_status": 4, "final_xy": [-1.732, 0.273], "distance_to_target_m": 0.237, "timed_out": false}
+{"event": "GOAL_SENT", "elapsed_sec": 22.667, "index": 3, "waypoint": "D", "target": [0.5, 1.8, 0.0]}
+{"event": "SEGMENT_RESULT", "elapsed_sec": 34.929, "index": 3, "waypoint": "D", "outcome": "SUCCEEDED", "action_status": 4, "final_xy": [0.244, 1.807], "distance_to_target_m": 0.256, "timed_out": false}
+{"event": "GOAL_SENT", "elapsed_sec": 34.93, "index": 4, "waypoint": "C", "target": [-0.5, 1.8, 0.0]}
+{"event": "SEGMENT_RESULT", "elapsed_sec": 44.591, "index": 4, "waypoint": "C", "outcome": "SUCCEEDED", "action_status": 4, "final_xy": [-0.315, 1.718], "distance_to_target_m": 0.202, "timed_out": false}
+{"event": "PATROL_SUCCEEDED", "elapsed_sec": 44.592, "reached": ["A", "B", "D", "C"]}

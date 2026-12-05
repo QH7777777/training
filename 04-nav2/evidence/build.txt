@@ -1,0 +1,4 @@
+Starting >>> patrol_node
+Finished <<< patrol_node [0.53s]
+
+Summary: 1 package finished [0.70s]
